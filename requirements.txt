@@ -1,0 +1,13 @@
+Flask==3.0.3
+Flask-Login==0.6.3
+Flask-SQLAlchemy==3.1.1
+Flask-WTF==1.2.1
+Flask-Migrate==4.0.7
+Werkzeug==3.0.3
+python-dotenv==1.0.1
+Werkzeug
+WTForms==3.1.2
+Pillow==10.4.0
+python-magic==0.4.27  # for MIME type detection
+psycopg2-binary==2.9.9  # for PostgreSQL
+Gunicorn==23.0.0
